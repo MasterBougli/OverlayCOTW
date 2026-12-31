@@ -10,6 +10,8 @@
 
 Rare Hunter affiche un bandeau de compteurs et un menu en français dans le jeu. Il lit la population en mémoire et enregistre automatiquement les nouvelles récoltes confirmées. La version 0.3.10 cible **COTW sur Steam, build 27286122, en solo**.
 
+**[Télécharger Rare Hunter 0.3.10 pour Windows x64 · ZIP portable](https://github.com/MasterBougli/OverlayCOTW/releases/download/v0.3.10/COTW-Rare-Hunter-0.3.10-win64.zip)** · [Notes de version](https://github.com/MasterBougli/OverlayCOTW/releases/tag/v0.3.10)
+
 [Installation](#installation) · [Raccourcis](#raccourcis) · [Défi Or](#défi-or-par-espèce) · [Récoltes](#récoltes-et-records) · [Fiabilité](#fiabilité-des-estimations) · [Compilation](#compilation)
 
 ![Menu Rare Hunter 0.3.10 avec les compteurs, les filtres de rareté et une fiche d’élan](docs/images/rare-hunter.png)
@@ -18,7 +20,7 @@ Rare Hunter affiche un bandeau de compteurs et un menu en français dans le jeu.
 
 ## Installation
 
-1. Télécharge le [code source de la version 0.3.10](https://github.com/MasterBougli/OverlayCOTW/archive/refs/tags/v0.3.10.zip) et [compile le projet](#compilation) sous Windows x64 pour obtenir le dossier portable.
+1. Télécharge le [ZIP portable pour Windows x64](https://github.com/MasterBougli/OverlayCOTW/releases/download/v0.3.10/COTW-Rare-Hunter-0.3.10-win64.zip) et extrais le dossier complet. Il contient les fichiers prêts à lancer.
 2. Ouvre une réserve en solo dans COTW. Attends que ton chasseur soit en jeu.
 3. Lance **COTW-Rare-Hunter.exe** avec **cotw_ingame.dll** dans le même dossier. Le chargeur vérifie l’empreinte de l’exécutable Steam.
 4. Dans le menu, coche **Afficher les compteurs** et choisis les raretés qui t’intéressent. Active **Informations de l’animal repéré** pour voir la fiche aux jumelles.
