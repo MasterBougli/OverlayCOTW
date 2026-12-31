@@ -1,0 +1,22 @@
+[
+  {
+    "recorded_at": "2026-12-29T15:57:38.1657294Z",
+    "sha256": "DFE94B9B5AC11AD214D16E14C384650BBCDB1B56B442BE0BA71420A96CE220B1",
+    "file": "animal_details.json"
+  },
+  {
+    "recorded_at": "2026-12-29T15:57:38.4172825Z",
+    "sha256": "EB2FF652640D730E4A1C72852D90537609A61548ECF2AA0DBC9DB1D4D9F16EBC",
+    "file": "animal_names.json"
+  },
+  {
+    "recorded_at": "2026-12-29T15:57:38.4226257Z",
+    "sha256": "953437DB4FAB0F6EC4C7BBF36CA14517097B43C6D416A5CA4BEC4FD145D5C3DF",
+    "file": "reserves.json"
+  },
+  {
+    "recorded_at": "2026-12-29T15:57:38.4261303Z",
+    "sha256": "008D534EF45A2179AEE585B12DF51E05A01DF8AE28473BF0753DCE36F2C8C4F9",
+    "file": "species.json"
+  }
+]

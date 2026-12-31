@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "url": "https://github.com/hakkitoudouble/waypoint",
+      "license": "MIT",
+      "usage": "Structure SAVE/ADF, noms d’espèces, noms de réserves, convention de catégories de pelage",
+      "files": [
+        "cotw/save.py",
+        "cotw/adf.py",
+        "cotw/data/species_hashes.json",
+        "cotw/data/reserves.json",
+        "cotw/data/fur_catalogue.json"
+      ]
+    },
+    {
+      "url": "https://github.com/RyMaxim/apc",
+      "license": "MIT",
+      "usage": "Champs Great One ; seuils de trophée et probabilités de pelage ; conversion graine visuelle en probabilité",
+      "files": [
+        "apc/adf.py",
+        "apc/config/animal_details.json",
+        "apc/fur_seed.py"
+      ]
+    },
+    {
+      "url": "https://www.nexusmods.com/thehuntercallofthewild/mods/41",
+      "usage": "Animal Population Scanner : référence identifiée, page inaccessible au navigateur de recherche ; aucun binaire téléchargé ni exécuté"
+    },
+    {
+      "url": "https://github.com/kk49/deca",
+      "usage": "Lecture native des index TAB v3, schéma adapté de python/deca/deca/ff_arc_tab.py sous MIT ; licence conservée"
+    },
+    {
+      "url": "https://store.steampowered.com/app/518790/theHunter_Call_of_the_Wild/",
+      "usage": "Vérification AppID Steam"
+    },
+    {
+      "url": "https://crates.io/crates/eframe/0.31.1",
+      "usage": "Version egui/eframe cohérente, choisie et compilée localement"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-updatelayeredwindow",
+      "usage": "Contrat alpha prémultiplié Win32"
+    }
+  ],
+  "caveat": "Les tables communautaires ne remplacent pas des fichiers positifs de référence. Les empreintes des fichiers téléchargés sont conservées dans data/provenance.json."
+}

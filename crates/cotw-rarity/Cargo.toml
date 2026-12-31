@@ -1,0 +1,12 @@
+[package]
+name = "cotw-rarity"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+cotw-core = { path = "../cotw-core" }
+
+
+serde.workspace = true
+serde_json.workspace = true

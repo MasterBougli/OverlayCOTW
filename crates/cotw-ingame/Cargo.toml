@@ -1,0 +1,22 @@
+[package]
+name = "cotw-ingame"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+cotw-parser = { path = "../cotw-parser" }
+cotw-runtime = { path = "../cotw-runtime" }
+cotw-core = { path = "../cotw-core" }
+cotw-overlay = { path = "../cotw-overlay" }
+cotw-platform = { path = "../cotw-platform" }
+cotw-rarity = { path = "../cotw-rarity" }
+hudhook.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+image.workspace = true
+windows = { workspace = true, features = ["Win32_Devices_HumanInterfaceDevice", "Win32_UI_Input_XboxController"] }

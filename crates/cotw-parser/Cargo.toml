@@ -1,0 +1,15 @@
+[package]
+name = "cotw-parser"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+cotw-core = { path = "../cotw-core" }
+flate2 = "1.1"
+thiserror.workspace = true
+sha2.workspace = true
+[dev-dependencies]
+tempfile = "3"
+
+serde_json.workspace = true
